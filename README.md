@@ -29,18 +29,14 @@ Silently zeros out any youtube.com timestamp on load, forcing playback from the 
 
 ## Vibe Coded Scripts:
 I won't lie when and say that I'm not a little lazy, these scripts are almost fully made with Gemini and Claude, I've audited each of them and I can say with 99% certainty that they actually work.
-### [gemini-link-fixer.user.js](https://raw.githubusercontent.com/chrislowles/userscripts/main/gemini-link-fixer.user.js)
-Monitors Gemini for links that point to Google Search queries of URLs and converts them into direct links.
-### [letterboxd-review-autoexpander.user.js](https://raw.githubusercontent.com/chrislowles/userscripts/main/letterboxd-review-autoexpander.user.js)
-Automatically expands all truncated reviews on Letterboxd film and reviews pages, including "more" links.
-### [phanpy-auto-local.user.js](https://raw.githubusercontent.com/chrislowles/userscripts/main/phanpy-auto-local.user.js)
-Automatically clicks "Switch to my instance" button in Phanpy.
-### [reddit-account-age.user.js](https://raw.githubusercontent.com/chrislowles/userscripts/main/reddit-account-age.user.js)
-Displays the account age of a user next to their username in Reddit comments.
+### [autoexpander.user.js](https://raw.githubusercontent.com/chrislowles/userscripts/main/autoexpander.user.js)
+Automatically expands truncated reviews on Letterboxd and truncated comments/descriptions on YouTube.
 ### [skipper.user.js](https://raw.githubusercontent.com/chrislowles/userscripts/main/skipper.user.js)
 Marks various sections on YouTube's progress bar using the SponsorBlock API. Press a configurable key to skip the current segment manually.
-### [yt-autoexpand-comments.user.js](https://raw.githubusercontent.com/chrislowles/userscripts/main/yt-autoexpand-comments.user.js)
-Automatically clicks truncated "Read more" or "Show more" buttons on YouTube.
+### [gemini-link-fixer.user.js](https://raw.githubusercontent.com/chrislowles/userscripts/main/gemini-link-fixer.user.js)
+Monitors Gemini for links that point to Google Search queries of URLs and converts them into direct links.
+### [phanpy-auto-local.user.js](https://raw.githubusercontent.com/chrislowles/userscripts/main/phanpy-auto-local.user.js)
+Automatically clicks "Switch to my instance" button in Phanpy.
 
 ---
 
