@@ -31,6 +31,8 @@ Silently zeros out any youtube.com timestamp on load, forcing playback from the 
 I won't lie when and say that I'm not a little lazy, these scripts are almost fully made with Gemini and Claude, I've audited each of them and I can say with 99% certainty that they actually work.
 ### [autoexpander.user.js](https://raw.githubusercontent.com/chrislowles/userscripts/main/autoexpander.user.js)
 Automatically expands truncated reviews on Letterboxd and truncated comments/descriptions on YouTube.
+### [yt-blocklist.user.js](https://raw.githubusercontent.com/chrislowles/userscripts/main/yt-blocklist.user.js)
+Adds "Block video" / "Block channel" buttons to YouTube video cards, hides blocked items and redirects away from their pages.
 ### [skipper.user.js](https://raw.githubusercontent.com/chrislowles/userscripts/main/skipper.user.js)
 Marks various sections on YouTube's progress bar using the SponsorBlock API. Press a configurable key to skip the current segment manually.
 ### [gemini-link-fixer.user.js](https://raw.githubusercontent.com/chrislowles/userscripts/main/gemini-link-fixer.user.js)
